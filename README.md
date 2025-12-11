@@ -29,7 +29,7 @@ Anything that’s **challenging, innovative, or fast-paced** — whether it’s 
 ---
 
 ### 📫 Find Me On
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Junaid%20Zaib-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/u-hassan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Junaid%20Zaib-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junaidzaib12)
 
 ---
 
